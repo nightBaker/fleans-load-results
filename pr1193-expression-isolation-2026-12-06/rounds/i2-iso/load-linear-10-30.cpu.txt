@@ -1,0 +1,13 @@
+fleans-core           68.1 %
+fleans-worker         44.3 %
+kafka                 34.0 %
+citus-coord           21.8 %
+citus-w2              10.8 %
+citus-w1              10.3 %
+postgres               7.6 %
+fleans-api             6.7 %
+postgres-replica       1.8 %
+postgres-ops           0.7 %
+nginx                  0.5 %
+external-worker        0.1 %
+total                206.7 %

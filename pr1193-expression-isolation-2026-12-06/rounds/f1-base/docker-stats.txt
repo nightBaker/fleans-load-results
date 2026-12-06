@@ -1,0 +1,16 @@
+fleans-load-nginx-1 0.00% 31.4MiB / 128MiB
+fleans-load-external-worker-2 0.02% 48.69MiB / 256MiB
+fleans-load-external-worker-1 0.02% 49.7MiB / 256MiB
+fleans-load-fleans-worker-1 2.03% 279.9MiB / 512MiB
+fleans-load-fleans-api-2 0.04% 170MiB / 512MiB
+fleans-load-fleans-api-1 0.04% 149.9MiB / 512MiB
+fleans-load-fleans-core-2 1.55% 280.8MiB / 1GiB
+fleans-load-fleans-core-3 1.12% 266.7MiB / 1GiB
+fleans-load-fleans-core-1 1.98% 277MiB / 1GiB
+fleans-load-postgres-replica-1 0.09% 191.1MiB / 768MiB
+fleans-load-postgres-1 0.10% 242.6MiB / 1.25GiB
+fleans-load-postgres-ops-1 0.03% 259.9MiB / 768MiB
+fleans-load-kafka-1 58.88% 577.2MiB / 1.25GiB
+fleans-load-citus-w1-1 0.20% 357.9MiB / 1.25GiB
+fleans-load-citus-coord-1 0.04% 226.1MiB / 1.25GiB
+fleans-load-citus-w2-1 10.10% 359.9MiB / 1.25GiB
