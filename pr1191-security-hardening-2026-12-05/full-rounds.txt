@@ -1,0 +1,57 @@
+## load-linear-10
+  30 r1-base   cps=  30.0 p50=0.044 p95=0.134 p99=0.252 failed=0 nf=0 rej=0.00% core=77.0 worker=29.4 total=220.6
+  30 r1-new    cps=  30.0 p50=0.063 p95=0.292 p99=0.519 failed=0 nf=0 rej=0.00% core=87.9 worker=35.1 total=256.8
+  30 r2-base   cps=  30.0 p50=0.045 p95=0.101 p99=0.166 failed=0 nf=0 rej=0.00% core=77.7 worker=32.0 total=229.7
+  30 r2-new    cps=  30.0 p50=0.046 p95=0.134 p99=0.242 failed=0 nf=0 rej=0.00% core=76.8 worker=29.5 total=228.1
+  30 r3-base   cps=  30.0 p50=0.046 p95=0.107 p99=0.161 failed=0 nf=0 rej=0.00% core=79.5 worker=31.9 total=228.8
+  30 r3-new    cps=  30.0 p50=0.046 p95=0.124 p99=0.218 failed=0 nf=0 rej=0.00% core=77.0 worker=31.8 total=232.3
+  45 r1-base   cps=  45.0 p50=0.054 p95=0.171 p99=0.244 failed=0 nf=0 rej=0.00% core=94.9 worker=33.2 total=257.9
+  45 r1-new    cps=  45.0 p50=0.078 p95=0.241 p99=0.382 failed=0 nf=0 rej=0.00% core=101.7 worker=37.3 total=277.7
+  45 r2-base   cps=  45.0 p50=0.053 p95=0.227 p99=0.465 failed=0 nf=0 rej=0.00% core=93.3 worker=35.0 total=259.9
+  45 r2-new    cps=  44.9 p50=0.054 p95=0.192 p99=0.299 failed=0 nf=0 rej=0.05% core=95.0 worker=33.5 total=254.9
+  45 r3-base   cps=  45.0 p50=0.057 p95=0.241 p99=0.513 failed=0 nf=0 rej=0.00% core=96.6 worker=37.3 total=267.1
+  45 r3-new    cps=  45.0 p50=0.041 p95=0.126 p99=0.342 failed=0 nf=0 rej=0.00% core=88.4 worker=35.6 total=244.4
+  60 r1-base   cps=  60.0 p50=0.184 p95=0.897 p99=1.523 failed=0 nf=0 rej=0.04% core=111.0 worker=38.5 total=308.0
+  60 r1-new    cps=  59.3 p50=0.365 p95=3.024 p99=3.769 failed=0 nf=0 rej=1.04% core=111.4 worker=37.0 total=323.8
+  60 r2-base   cps=  60.0 p50=0.090 p95=0.673 p99=1.140 failed=0 nf=0 rej=0.00% core=107.8 worker=37.7 total=297.8
+  60 r2-new    cps=  60.0 p50=0.186 p95=0.609 p99=0.939 failed=0 nf=0 rej=0.60% core=109.9 worker=37.5 total=310.9
+  60 r3-base   cps=  60.1 p50=0.226 p95=0.708 p99=1.265 failed=0 nf=0 rej=0.02% core=112.8 worker=39.4 total=323.5
+  60 r3-new    cps=  60.0 p50=0.098 p95=0.386 p99=0.677 failed=0 nf=0 rej=0.00% core=108.6 worker=37.4 total=297.8
+  75 r1-base   cps=  74.5 p50=4.470 p95=8.370 p99=10.116 failed=0 nf=0 rej=0.44% core=115.7 worker=38.2 total=340.3
+  75 r1-new    cps=  74.1 p50=3.597 p95=5.826 p99=6.857 failed=0 nf=0 rej=0.76% core=118.8 worker=38.5 total=350.2
+  75 r2-base   cps=  75.1 p50=0.267 p95=2.014 p99=2.910 failed=0 nf=0 rej=0.23% core=114.8 worker=37.8 total=327.7
+  75 r2-new    cps=  74.9 p50=2.640 p95=5.906 p99=6.908 failed=0 nf=0 rej=0.00% core=118.0 worker=39.7 total=343.9
+  75 r3-base   cps=  74.9 p50=1.630 p95=4.989 p99=6.012 failed=0 nf=0 rej=0.05% core=118.6 worker=36.8 total=344.6
+  75 r3-new    cps=  75.0 p50=0.597 p95=2.422 p99=3.020 failed=0 nf=0 rej=0.00% core=117.1 worker=38.3 total=338.4
+## load-one-task
+  50 r1-base   cps=  50.0 p50=0.138 p95=0.215 p99=0.244 failed=0 nf=0 rej=0.00% core=77.0 worker=26.2 total=218.0
+  50 r1-new    cps=  50.0 p50=0.156 p95=0.269 p99=0.386 failed=0 nf=0 rej=0.00% core=90.7 worker=28.4 total=264.2
+  50 r2-base   cps=  50.0 p50=0.133 p95=0.213 p99=0.242 failed=0 nf=0 rej=0.00% core=74.0 worker=24.1 total=213.6
+  50 r2-new    cps=  50.0 p50=0.147 p95=0.256 p99=0.393 failed=0 nf=0 rej=0.00% core=85.8 worker=27.0 total=248.8
+  50 r3-base   cps=  50.0 p50=0.138 p95=0.217 p99=0.250 failed=0 nf=0 rej=0.00% core=78.1 worker=25.5 total=223.2
+  50 r3-new    cps=  50.0 p50=0.137 p95=0.214 p99=0.248 failed=0 nf=0 rej=0.00% core=76.7 worker=26.5 total=215.9
+ 100 r1-base   cps=  99.6 p50=0.191 p95=0.390 p99=0.665 failed=0 nf=0 rej=0.28% core=110.0 worker=34.1 total=305.3
+ 100 r1-new    cps=  87.2 p50=0.304 p95=0.660 p99=0.865 failed=0 nf=0 rej=11.29% core=116.8 worker=30.0 total=326.2
+ 100 r2-base   cps= 100.0 p50=0.162 p95=0.271 p99=0.410 failed=0 nf=0 rej=0.00% core=107.2 worker=31.5 total=287.4
+ 100 r2-new    cps= 100.0 p50=0.218 p95=0.504 p99=0.712 failed=0 nf=0 rej=0.07% core=113.7 worker=34.9 total=318.2
+ 100 r3-base   cps=  99.9 p50=0.165 p95=0.276 p99=0.353 failed=0 nf=0 rej=0.00% core=108.6 worker=31.6 total=290.3
+ 100 r3-new    cps=  98.9 p50=0.224 p95=0.519 p99=1.021 failed=0 nf=0 rej=0.87% core=117.1 worker=33.9 total=326.3
+ 150 r1-base   cps= 135.2 p50=0.310 p95=0.721 p99=0.969 failed=0 nf=0 rej=8.29% core=116.2 worker=35.0 total=333.7
+ 150 r1-new    cps= 107.0 p50=0.322 p95=0.686 p99=0.872 failed=0 nf=0 rej=26.97% core=115.8 worker=29.2 total=328.6
+ 150 r2-base   cps= 138.4 p50=0.324 p95=0.702 p99=0.925 failed=0 nf=0 rej=5.79% core=118.3 worker=32.9 total=337.7
+ 150 r2-new    cps= 135.8 p50=0.347 p95=0.758 p99=1.053 failed=0 nf=0 rej=8.47% core=117.5 worker=33.4 total=337.6
+ 150 r3-base   cps= 149.1 p50=0.241 p95=0.514 p99=0.692 failed=0 nf=0 rej=0.36% core=117.8 worker=32.1 total=330.1
+ 150 r3-new    cps= 127.6 p50=0.339 p95=0.706 p99=0.929 failed=0 nf=0 rej=12.16% core=117.7 worker=31.9 total=335.8
+## long-diverse
+r1-base -
+r1-new    completed=1901 not=406 e2e med=3481 p95=5696 engine med=3178 p95=5146 path_mismatch=0 inst_failed=0
+r2-base   completed=1933 not=81 e2e med=3698 p95=4919 engine med=3532 p95=4464 path_mismatch=0 inst_failed=0
+r2-new    completed=1907 not=333 e2e med=3734 p95=4926 engine med=3570 p95=4605 path_mismatch=0 inst_failed=0
+r3-base   completed=2253 not=0 e2e med=3013 p95=4269 engine med=2772 p95=3921 path_mismatch=0 inst_failed=0
+r3-new    completed=1819 not=1113 e2e med=3909 p95=5322 engine med=3675 p95=4824 path_mismatch=0 inst_failed=0
+r1-base fleans-core 2 fleans-api 0 fleans-worker 0 external-worker 0 
+r1-new fleans-core 2 fleans-api 0 fleans-worker 168 external-worker 0 
+r2-base fleans-core 2 fleans-api 0 fleans-worker 181 external-worker 0 
+r2-new fleans-core 2 fleans-api 0 fleans-worker 180 external-worker 0 
+r3-base fleans-core 2 fleans-api 0 fleans-worker 246 external-worker 0 
+r3-new fleans-core 2 fleans-api 0 fleans-worker 180 external-worker 0 

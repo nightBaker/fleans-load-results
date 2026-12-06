@@ -1,0 +1,4 @@
+l1-new   completed=1632 starts_rejected=138 e2e med=4368 p95=5609 engine med=4063 p95=5225 mismatch=0 failed=0
+l2-base  completed=2012 starts_rejected=329 e2e med=3218 p95=4860 engine med=2933 p95=4313 mismatch=0 failed=0
+l3-base  completed=2121 starts_rejected=199 e2e med=3231 p95=4287 engine med=2973 p95=3976 mismatch=0 failed=0
+l4-new   completed=2020 starts_rejected=166 e2e med=3667 p95=4346 engine med=3508 p95=4038 mismatch=0 failed=0
