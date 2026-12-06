@@ -1,0 +1,7 @@
+services:
+  fleans-core:
+    environment:
+      Fleans__Expressions__Processes: "${EXPR_PROCS:-2}"
+  fleans-worker:
+    environment:
+      Fleans__Expressions__Processes: "${EXPR_PROCS:-2}"
