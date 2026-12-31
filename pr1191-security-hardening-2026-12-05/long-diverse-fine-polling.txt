@@ -1,0 +1,4 @@
+f1-base  completed=1451 not=2 stage_to_approval=1169/1255/1296 stage_to_review=1084/1125/1140 stage_to_confirm=6/15/21 stage_to_completed=69/144/160 end_to_end=2469/2673/2754 engine_duration=2372/2540/2618
+f2-new   completed=1458 not=1 stage_to_approval=1166/1245/1290 stage_to_review=1084/1125/1139 stage_to_confirm=5/15/20 stage_to_completed=66/143/159 end_to_end=2459/2636/2718 engine_duration=2366/2515/2576
+f3-new   completed=1315 not=2 stage_to_approval=1256/1420/1475 stage_to_review=1112/1185/1205 stage_to_confirm=10/32/44 stage_to_completed=126/187/216 end_to_end=2721/3019/3123 engine_duration=2593/2853/2941
+f4-base  completed=1393 not=23 stage_to_approval=1205/1317/1367 stage_to_review=1099/1149/1175 stage_to_confirm=7/22/28 stage_to_completed=78/157/176 end_to_end=2572/2802/2895 engine_duration=2467/2663/2743
