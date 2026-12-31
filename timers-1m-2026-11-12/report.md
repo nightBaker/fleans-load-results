@@ -3,7 +3,13 @@
 Issue #886: do Orleans reminders on PostgreSQL carry a large number of BPMN timers, or does Fleans
 need the roadmap's sharded timer scheduler? Pass: timer lag p99 < 2 s and no timer lost.
 
-**Verdict: fail on this hardware.** The full million was armed at 300/s: 829 491 timers were pending,
+> **Measured before #1066 was fixed.** Since v0.15.0 (nightBaker/fleans#1099) each Core silo delivers a
+> bounded number of due timers at a time, so a burst turns into lag instead of taking silos down: on a
+> 4-vCPU VM (2026-11-19) 60 000 timers due within one minute all fired in ~6.5 minutes and no Core silo
+> was lost. Current numbers: [load-testing reference](https://nightbaker.github.io/fleans/reference/load-testing/).
+> No run of the full million with the fix is published here.
+
+**Verdict: fail on this hardware.** Of a requested million at 300/s, 829 486 timers were armed and pending,
 all silos stayed alive, and the reminders database stayed under one core. When they fell due, **none
 fired**: the Core silos sat at their 1 GB limit in back-to-back GC pauses (thread pool stalled up to
 42 s). Below the fire capacity, 10 000 per minute passes with lag p99 0.15 s; 60 000 already fails.
@@ -41,8 +47,10 @@ Lag is `CompletedAt − due time` from the read model; for the failed runs it co
 fired. `armed` < requested in `10k`/`60k` is k6's `dropped_iterations` at the arrival-rate start plus
 0.7 % 429s.
 
-- **1 M at 300/s ([`1m/`](1m)).** 1 000 107 starts over 56 minutes; 17 % were answered 429, so
-  829 491 instances parked on a timer and 829 493 reminders sat in `postgres-ops`. Arming itself
+- **1 M at 300/s ([`1m/`](1m)).** 1 000 107 starts over 56 minutes; 17 % were answered 429 and k6
+  counted 829 491 accepted. After the due minute the read model held 829 486 instances with an armed
+  timer (`armed` in [`1m/lag.txt`](1m/lag.txt), the number used in this report) and `postgres-ops`
+  829 493 reminders; the differences of 5 and 7 were not investigated. Arming itself
   was healthy: Core silos ~100 % CPU on average, reminders-Postgres 30 % (peak 141 %), no silo
   suspected. During the due minute the reminders database was idle (0–2 % CPU) and the Core and Worker
   silos ran flat at ~112 % CPU at their memory limit, logging 47 runtime stalls (GC pauses of 3–8 s,
@@ -75,18 +83,19 @@ declared dead instead of only memory saturation.
 
 ## What it means for 1.0
 
-- Pending timers: 829 000 pending timers sat in Postgres and in the silos without trouble while
+- Pending timers: 829 486 pending timers sat in Postgres and in the silos without trouble while
   they were far from due. They stop being cheap once they are all inside `ReminderLoadingWindow` and fall due together.
 - Timers falling due together: the fire rate is bounded by engine capacity, like any other start or
   transition. 1 M in one minute is 16 700 fires/s ≈ 170 laptop cores for that minute (see the
-  2026-10-24 estimate). What must change is how a burst above capacity behaves. Today it takes silos down;
+  2026-10-24 estimate). What must change is how a burst above capacity behaves. In this run it took silos down;
   it should turn into lag instead. That is #1066: bound concurrent timer deliveries per silo, or the
   roadmap's scheduler shards, which pace delivery by design.
 
 ## Files
 
 - `*/lag.txt` — `scripts/timers-1m-lag.sql` output.
-- `*/k6-summary.txt`, `161k/k6-summary.json` — k6 end-of-run summary.
-- `*/docker-stats.log.gz` — `docker stats` every 5 s (CPU %, memory per container).
-- `161k/core-warnings-by-event.txt` — Core silo warnings and errors, counted by logger and event id.
+- `{60k,161k,1m}/k6-summary.txt`, `{161k,1m}/k6-summary.json` — k6 end-of-run summary.
+- `{60k,161k,1m}/docker-stats.log.gz` — `docker stats` every 5 s (CPU %, memory per container).
+- `{161k,1m}/core-warnings-by-event.txt` — Core silo warnings and errors, counted by logger and event id.
+- `1m/gc-stalls.txt` — runtime stalls logged by the silos.
 - `60k/gcdump-core1-end-of-arming.txt.gz` — `dotnet-gcdump report` of core-1, 185 s into arming.
