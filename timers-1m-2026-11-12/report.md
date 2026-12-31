@@ -6,7 +6,7 @@ need the roadmap's sharded timer scheduler? Pass: timer lag p99 < 2 s and no tim
 > **Measured before #1066 was fixed.** Since v0.15.0 (nightBaker/fleans#1099) each Core silo delivers a
 > bounded number of due timers at a time, so a burst turns into lag instead of taking silos down: on a
 > 4-vCPU VM (2026-11-19) 60 000 timers due within one minute all fired in ~6.5 minutes and no Core silo
-> was lost. Current numbers: [load-testing reference](https://nightbaker.github.io/fleans/reference/load-testing/).
+> was lost: [`timers-1m-bounded-2026-11-19`](../timers-1m-bounded-2026-11-19/report.md).
 > No run of the full million with the fix is published here.
 
 **Verdict: fail on this hardware.** Of a requested million at 300/s, 829 486 timers were armed and pending,
